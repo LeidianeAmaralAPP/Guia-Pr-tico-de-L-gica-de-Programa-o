@@ -4,22 +4,22 @@ O **Manual Prático de Lógica de Programação em Java** foi estruturado para e
 
 ### O Que o Manual de Java Cobre
 
-| Etapa / Arquivo | Conceito de Lógica Trabalhado | Aplicação Prática no Código |
+| Etapa | Conceito de Lógica Trabalhado | Objetivo do Exercício |
 |---|---|---|
-| `java/README.md` | Compilação (`javac`), execução (`java`) e estrutura de classes e chaves. | Guia prático de como rodar arquivos `.java` e compreender a sintaxe base da linguagem. |
-| `SomaEMedia.java` | Variáveis tipadas (`double`), fluxo entrada/processamento/saída e aritmética. | Cálculo de soma e média aritmética com formatação decimal via `System.out.printf`. |
-| `ParOuImpar.java` | Operador de resto (`%`) e estrutura condicional (`if` / `else`). | Verificação de paridade com números inteiros (`int`), incluindo pares, ímpares e zero. |
-| `MaiorNumero.java` | Operadores de comparação (`>`, `==`) e encadeamento (`else if`). | Comparação entre dois valores contemplando maior, menor e empate. |
-| `Tabuada.java` | Laço contado (`for`) e controle de contador (`i++`). | Geração da tabuada de `1` a `10` de forma limpa e estruturada. |
-| `ContagemRegressiva.java` | Laço condicional (`while`) e decremento (`atual--`). | Contagem regressiva até zero com controle explícito para evitar loop infinito. |
-| `BuscaEmLista.java` | Arrays tipados (`String[]`), percurso por índice e comparação de textos. | Busca de elementos com `.equals()` e tratamento de array vazio ou item não encontrado. |
+| Execução no terminal | Compilação (`javac`), execução (`java`) e estrutura de classes e chaves. | Como compilar arquivos `.java` e executar uma classe pela linha de comando. |
+| Soma e média | Variáveis tipadas (`double`), fluxo entrada/processamento/saída e aritmética. | Cálculo de soma e média com formatação decimal via `System.out.printf`. |
+| Par ou ímpar | Operador de resto (`%`) e estrutura condicional (`if` / `else`). | Verificação de paridade com números inteiros (`int`), incluindo pares, ímpares e zero. |
+| Comparação de números | Operadores de comparação (`>`, `==`) e encadeamento (`else if`). | Comparação entre dois valores contemplando maior, menor e empate. |
+| Tabuada | Laço contado (`for`) e controle de contador (`i++`). | Geração da tabuada de `1` a `10` de forma limpa e estruturada. |
+| Contagem regressiva | Laço condicional (`while`) e decremento (`atual--`). | Contagem regressiva até zero com controle explícito para evitar loop infinito. |
+| Busca em lista | Arrays tipados (`String[]`), percurso por índice e comparação de textos. | Busca de elementos com `.equals()` e tratamento de array vazio ou item não encontrado. |
 
 ### Diferenciais da Abordagem em Java
 
 - **Tipagem explícita como aliada do aprendizado:** declarar tipos como `int` ou `double` torna mais visível que tipo de dado cada variável carrega e evita confusões silenciosas de tipo no início da jornada.
 - **Comparação correta de strings (`.equals()`):** o módulo destaca um ponto clássico onde iniciantes em Java costumam errar — comparar conteúdo de texto com `.equals()` em vez de `==` — prevenindo bugs desde os primeiros exercícios.
 - **Ciclo completo de compilação e execução:** ensina na prática a diferença entre compilar o código-fonte (`.java` → `.class`) e executar a classe resultante, consolidando o entendimento de como a JVM trabalha.
-- **Casos de borda testados no `main`:** cada classe traz cenários variados no método `main` (início, fim, ausência, valores iguais e zero) para validar o comportamento real do algoritmo.
+- **Casos de borda para praticar:** inclua cenários como valores iguais, zero, lista vazia e elemento ausente para validar o comportamento dos algoritmos.
 
 ### Como Posicionar Este Módulo em Portfólio ou Entrega
 
