@@ -1,0 +1,75 @@
+# Visão Geral do Manual de Lógica em Python, Java e JavaScript
+
+Este manual reúne a visão geral e a trilha de exercícios práticos de **Lógica de Programação** em **Python**, **Java** e **JavaScript**. A proposta é mostrar como os mesmos fundamentos de lógica — variáveis, operadores, estruturas condicionais, laços de repetição, funções/métodos e busca em listas — funcionam em linguagens com características diferentes, permitindo comparar o raciocínio e a sintaxe lado a lado.
+
+---
+
+## 1. Manual de Lógica em Python
+
+O **Manual Prático de Lógica de Programação em Python** foi estruturado para ensinar a construir raciocínio algorítmico em uma linguagem de leitura direta, limpa e muito acessível para quem está começando. O material guia o iniciante na criação de funções com `def`, na compreensão da indentação obrigatória, no uso de estruturas de decisão e repetição e na execução prática de scripts no terminal.
+
+### O Que o Manual de Python Cobre
+
+| Etapa / Arquivo | Conceito de Lógica Trabalhado | Aplicação Prática no Código |
+| :--- | :--- | :--- |
+| `python/README.md` | Execução via `python` / `python3`, indentação por espaços e leitura de blocos sem chaves `{ }`. | Guia prático de como rodar scripts `.py`, entender a estrutura da linguagem e evitar erros de indentação. |
+| `01_soma_e_media.py` | Variáveis, fluxo entrada/processamento/saída, operadores aritméticos (`+`, `/`) e *f-strings*. | Cálculo de soma e média aritmética de três notas com formatação decimal (`:.2f`) e exibição clara no terminal. |
+| `02_par_ou_impar.py` | Operador de módulo (`%`), igualdade (`==`) e estrutura condicional (`if` / `else`). | Verificação de paridade testando números pares, ímpares e zero com explicação do resto da divisão. |
+| `03_maior_numero.py` | Operadores de comparação (`>`, `==`) e ramificação múltipla (`if` / `elif` / `else`). | Comparação entre dois números contemplando o primeiro maior, o segundo maior e o caso de igualdade. |
+| `04_tabuada.py` | Laço contado (`for`), intervalo numérico (`range(1, 11)`) e multiplicação sequencial. | Geração automatizada da tabuada de `1` a `10` sem repetição manual de linhas de código. |
+| `05_contagem_regressiva.py` | Laço condicional (`while`), variável de controle e decremento (`atual -= 1`). | Contagem regressiva até zero com garantia de condição de parada para evitar loop infinito. |
+| `06_busca_em_lista.py` | Listas em Python, `enumerate()`, retorno antecipado (`return`) e validação de casos de borda. | Busca de itens em uma lista informando a posição encontrada, com tratamento de lista vazia ou item inexistente. |
+
+### Diferenciais da Abordagem em Python
+
+- **Sintaxe limpa para focar na lógica:** sem ponto e vírgula ou excesso de chaves, o iniciante concentra atenção na ordem dos passos, nas condições e na clareza do algoritmo.
+- **Funções organizadas e cenários variados:** cada exercício encapsula a lógica em uma função reutilizável e executa testes com valores positivos, zero, empates e listas vazias.
+- **Comentários didáticos linha a linha:** cada decisão importante no código vem explicada de forma simples para facilitar a revisão durante os estudos.
+
+---
+
+## 2. Manual de Lógica em Java
+
+O **Manual Prático de Lógica de Programação em Java** foi estruturado para ensinar a construir raciocínio algorítmico em uma linguagem estruturada, compilada e fortemente tipada. O material guia o iniciante na organização de classes e métodos, no uso consciente de tipos como `int`, `double` e `String`, na comparação segura de valores e na compilação e execução de programas no terminal.
+
+### O Que o Manual de Java Cobre
+
+| Etapa / Arquivo | Conceito de Lógica Trabalhado | Aplicação Prática no Código |
+| :--- | :--- | :--- |
+| `java/README.md` | Compilação via `javac`, execução via `java`, método `main`, chaves `{ }` e ponto e vírgula `;`. | Guia prático de como compilar e rodar arquivos `.java`, respeitar o nome da classe e evitar erros comuns. |
+| `SomaEMedia.java` | Variáveis tipadas (`double`), fluxo entrada/processamento/saída e aritmética decimal. | Cálculo de soma e média aritmética de três valores com formatação via `System.out.printf`. |
+| `ParOuImpar.java` | Operador de resto (`%`), igualdade (`==`) e estrutura condicional (`if` / `else`). | Verificação de paridade com números inteiros (`int`) testando pares, ímpares e zero. |
+| `MaiorNumero.java` | Operadores de comparação (`>`, `==`) e encadeamento (`if` / `else if` / `else`). | Comparação entre dois valores contemplando maior, menor e empate com mensagens claras. |
+| `Tabuada.java` | Laço contado (`for`), inicialização, condição (`i <= 10`) e incremento (`i++`). | Geração da tabuada de `1` a `10` de forma limpa, repetitiva e estruturada. |
+| `ContagemRegressiva.java` | Laço condicional (`while`), variável de controle e decremento (`atual--`). | Contagem regressiva até zero com atualização explícita para evitar loop infinito. |
+| `BuscaEmLista.java` | Arrays tipados (`String[]`), propriedade `.length`, laço `for` e método `.equals()`. | Busca de elementos em um array com comparação segura de strings e tratamento de array vazio ou item ausente. |
+
+### Diferenciais da Abordagem em Java
+
+- **Tipagem explícita desde o início:** declarar os tipos das variáveis (`int`, `double`, `String`, `boolean`) ajuda a entender como a memória e os tipos de dados se comportam em cada operação.
+- **Atenção a armadilhas clássicas da linguagem:** destaca o uso de `.equals()` para comparar textos em vez de `==`, além da correspondência obrigatória entre o nome do arquivo `.java` e a `public class`.
+- **Ciclo completo de compilação e execução:** mostra na prática como o código passa pela compilação (`javac`) antes de ser executado (`java`), reforçando a base de linguagens compiladas.
+
+---
+
+## 3. Manual de Lógica em JavaScript
+
+O **Manual Prático de Lógica de Programação em JavaScript** foi estruturado para ensinar a construir raciocínio algorítmico em uma linguagem versátil, presente tanto nos navegadores web quanto no servidor via **Node.js**. O material guia o iniciante na escrita de funções claras, no uso consciente de `const` e `let`, na igualdade estrita (`===`), na exibição de mensagens com *template strings* e na execução prática de scripts no terminal ou no console do navegador.
+
+### O Que o Manual de JavaScript Cobre
+
+| Etapa / Arquivo | Conceito de Lógica Trabalhado | Aplicação Prática no Código |
+| :--- | :--- | :--- |
+| `javascript/README.md` | Execução via `node`, uso do console do navegador (`F12`), chaves `{ }` e boas práticas iniciais. | Guia prático de como rodar scripts `.js` no terminal ou navegador e evitar armadilhas comuns da linguagem. |
+| `01_soma_e_media.js` | Variáveis (`const`), fluxo entrada/processamento/saída, aritmética e *template strings*. | Cálculo de soma e média aritmética de três valores com formatação decimal via `.toFixed(2)` e `console.log`. |
+| `02_par_ou_impar.js` | Operador de módulo (`%`), igualdade estrita (`===`) e estrutura condicional (`if` / `else`). | Verificação de paridade testando números pares, ímpares e zero com comparação segura. |
+| `03_maior_numero.js` | Operadores de comparação (`>`, `===`) e encadeamento (`if` / `else if` / `else`). | Comparação entre dois valores contemplando maior, menor e empate com mensagens claras. |
+| `04_tabuada.js` | Laço contado (`for`), inicialização (`let i = 1`), condição (`i <= 10`) e incremento (`i++`). | Geração da tabuada de `1` a `10` de forma limpa, repetitiva e estruturada. |
+| `05_contagem_regressiva.js` | Laço condicional (`while`), variável de controle (`let`) e decremento (`atual--`). | Contagem regressiva até zero com atualização explícita para evitar loop infinito. |
+| `06_busca_em_lista.js` | Arrays em JavaScript, propriedade `.length`, laço `for` e retorno antecipado (`return`). | Busca de elementos em um array informando a posição encontrada, com tratamento de array vazio ou item ausente. |
+
+### Diferenciais da Abordagem em JavaScript
+
+- **Uso consciente de `const`, `let` e `===`:** incentiva `const` para valores que não mudam, `let` quando há reatribuição e `===` para igualdade estrita, reduzindo bugs causados por coerção automática de tipos.
+- **Execução no terminal ou no navegador:** ensina a rodar os códigos com `node` no terminal e também a testá-los rapidamente no console (`F12`) do navegador.
+- **Saída clara com *template strings*:** o uso de crases (`` `... ${variavel} ...` ``) e `.toFixed(2)` deixa os resultados legíveis e bem formatados logo nos primeiros exercícios.
