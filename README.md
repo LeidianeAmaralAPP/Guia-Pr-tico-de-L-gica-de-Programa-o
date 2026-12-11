@@ -327,4 +327,38 @@ Por exemplo, para par ou ímpar, teste `8` (esperado: par), `7` (ímpar) e `0` (
 - **Monte um portfólio honesto:** um portfólio é uma coleção de projetos que mostra o que você sabe fazer. Explique o objetivo de cada exercício, o que você implementou e o que ainda está aprendendo. Se recebeu ajuda de uma pessoa, curso ou ferramenta de IA, reconheça essa ajuda e revise o código para conseguir explicá-lo.
 
 Você não precisa saber tudo para começar a compartilhar seus estudos. Um projeto pequeno, claro e feito por você já mostra progresso.
-# Guia-Pr-tico-de-L-gica-de-Programa-o
+
+# Guia-Prático-de-Lógica-de-Programação
+
+### Visão Geral do Manual
+
+O **Manual de Lógica de Programação e Git/GitHub para Iniciantes** foi concebido como um guia prático, progressivo e acessível para quem está dando os primeiros passos na tecnologia. Ele une dois pilares indispensáveis da formação em software:
+
+1. **Fundamentos de lógica de programação:** como estruturar o raciocínio para resolver problemas reais antes mesmo de se preocupar com a sintaxe específica de uma linguagem.
+2. **Controle de versão e colaboração:** como registrar a evolução do código com **Git** e publicar um portfólio organizado e legível no **GitHub**.
+
+### Estrutura e Conteúdo Detalhado
+
+| Seção / Pasta | Propósito no Manual | Principais Entregas |
+|---|---|---|
+| **Seção 1 — Boas-vindas** | Reduzir a barreira inicial de quem começa do zero e orientar o ritmo de estudo. | Diretrizes de estudo sem travar, mentalidade diante de erros e ordem recomendada de leitura. |
+| **Seção 2 — Lógica Essencial** | Traduzir conceitos abstratos para situações cotidianas antes do código. | Algoritmo, entrada/processamento/saída, variáveis, tipos, operadores, condicionais, laços e funções. |
+| **Seção 3 — Git e GitHub** | Ensinar o fluxo diário de versionamento com segurança e clareza. | Diferença entre Git e GitHub, criação de repositório, `clone`, `pull`, `add`, `commit`, `push` e solução de erros comuns. |
+| **Seção 4 — Pastas `python/`, `java/`, `javascript/`** | Mostrar como a mesma lógica se aplica em três paradigmas e sintaxes populares. | Guias locais (`README.md` em cada pasta) e 6 exercícios resolvidos e comentados por linguagem. |
+| **Seção 5 — Trilha de Exercícios** | Consolidar o aprendizado por meio da prática incremental e testes manuais. | Exercícios básicos e intermediários com critérios de teste e validação de casos de borda. |
+| **Seção 6 — Boas Práticas** | Criar hábitos profissionais desde os primeiros códigos. | Nomenclatura clara, commits legíveis, como pedir ajuda com contexto e portfólio honesto. |
+
+### Diferenciais Pedagógicos e Técnicos
+
+- **Linguagem acolhedora e sem jargões soltos:** todo termo técnico é apresentado com explicação prática e analogia do dia a dia, evitando que o iniciante se sinta excluído por vocabulário avançado.
+- **Comparação multilíngue real:** ao reunir **Python**, **Java** e **JavaScript** em torno dos mesmos seis problemas — soma e média, par ou ímpar, maior número, tabuada, contagem regressiva e busca em lista — o estudante percebe que **a lógica é universal**, enquanto a sintaxe muda conforme a linguagem.
+- **Foco em validação e casos de borda:** os exemplos não mostram apenas o "caminho feliz"; eles incluem zero, empates, listas vazias e condições de parada para evitar loops infinitos e falhas silenciosas.
+- **Organização pronta para portfólio:** cada pasta possui seu próprio `README.md` com instruções de execução, facilitando a navegação tanto de quem estuda quanto de quem avalia o repositório.
+
+### Como Apresentar Este Projeto em Portfólio ou Entrega
+
+Se você for apresentar este manual em um perfil profissional, LinkedIn, entrevista ou entrega de desafio, destaque estes pontos:
+
+- **Problema que resolve:** ajuda iniciantes absolutos a superarem o bloqueio inicial de lógica e versionamento em um único lugar, com exemplos executáveis.
+- **Abordagem didática:** combina teoria aplicada, analogias simples, execução passo a passo e exercícios graduais.
+- **Qualidade de organização:** estrutura modular em pastas por linguagem, documentação específica por módulo e códigos comentados linha a linha.
