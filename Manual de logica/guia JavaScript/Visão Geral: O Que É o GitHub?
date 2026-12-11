@@ -1,0 +1,55 @@
+# 🐙 Guia Completo do GitHub para Iniciantes
+
+Bem-vindo(a)! Este guia foi criado para ajudar quem está dando os primeiros passos no **GitHub** e no **controle de versões com Git**, explicando desde os conceitos básicos até o fluxo diário de trabalho e boas práticas para montar um portfólio profissional.
+
+---
+
+## 📌 O que é o GitHub (e qual a diferença para o Git)?
+
+Muita gente confunde os dois no começo, mas eles têm papéis diferentes e complementares:
+
+| Ferramenta | O que é | Onde fica | Analogia simples |
+| :--- | :--- | :--- | :--- |
+| **Git** | Sistema de controle de versões que registra o histórico de alterações dos seus arquivos. | Instalado no **seu computador**. | O "salvar pontos de progresso" de um jogo no seu próprio aparelho. |
+| **GitHub** | Plataforma online que hospeda repositórios Git, permite colaboração e funciona como portfólio. | Na **nuvem (internet)**. | Uma vitrine e backup online onde seus projetos ficam guardados e visíveis. |
+
+---
+
+## 📚 Glossário Essencial do GitHub
+
+Antes de rodar comandos, entenda os termos mais usados no dia a dia:
+
+- **Perfil (`github.com/seu-usuario`):** sua página pública com bio, repositórios em destaque e histórico de atividades.
+- **Repositório (`Repo`):** a pasta de um projeto monitorada pelo Git. Pode existir localmente no seu computador e remotamente no GitHub.
+- **`README.md`:** arquivo em Markdown exibido automaticamente na página inicial do repositório. Serve como a "capa" explicando o projeto.
+- **`.gitignore`:** arquivo que lista o que o Git deve ignorar (como senhas em `.env`, pastas temporárias ou arquivos pesados desnecessários).
+- **Clone (`git clone`):** baixar uma cópia completa de um repositório do GitHub para o seu computador pela primeira vez.
+- **Commit (`git commit`):** salvar um conjunto de alterações no histórico local do Git com uma mensagem explicando o que mudou.
+- **Push (`git push`):** enviar os commits feitos no seu computador para o repositório no GitHub.
+- **Pull (`git pull`):** baixar para o seu computador as atualizações mais recentes que estão no GitHub.
+- **Branch:** uma ramificação paralela do projeto para testar funcionalidades ou correções sem mexer diretamente na versão principal (`main`).
+- **Fork:** criar uma cópia do repositório de outra pessoa na sua própria conta do GitHub para estudar ou modificar livremente.
+- **Pull Request (`PR`):** solicitação formal para revisar e unir alterações de uma *branch* ou *fork* ao projeto principal.
+
+---
+
+## 🚀 Passo a Passo: Do Zero ao Primeiro Projeto no GitHub
+
+### 1. Criar sua conta no GitHub
+1. Acesse [github.com](https://github.com) e clique em **Sign up**.
+2. Escolha um nome de usuário profissional e fácil de lembrar, informe seu e-mail e crie uma senha segura.
+3. Confirme o cadastro pelo código enviado ao seu e-mail.
+
+### 2. Criar seu primeiro repositório
+1. Na página inicial do GitHub, clique no botão **New** (ou no ícone `+` no canto superior direito → **New repository**).
+2. Preencha o **Repository name** (ex.: `meu-primeiro-repositorio`).
+3. Adicione uma descrição curta sobre o objetivo do projeto.
+4. Deixe marcado como **Public** se quiser exibir no seu portfólio.
+5. Marque a opção **Add a README file** e clique em **Create repository**.
+
+### 3. Configurar o Git no seu computador (apenas na primeira vez)
+Com o Git instalado, abra o terminal (ou Git Bash no Windows) e informe seu nome e e-mail:
+
+```bash
+git config --global user.name "Seu Nome"
+git config --global user.email "seu-email@exemplo.com"
