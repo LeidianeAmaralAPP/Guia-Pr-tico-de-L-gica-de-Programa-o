@@ -1,0 +1,102 @@
+# 📘 Guia Completo de Lógica de Programação (Python, Java e JavaScript) e Git/GitHub para Iniciantes
+
+Bem-vindo(a)! Este guia reúne em uma única página tudo o que você precisa para dar os primeiros passos em **Lógica de Programação** (com exemplos práticos em **Python**, **Java** e **JavaScript**) e dominar o fluxo essencial de **Git e GitHub** para organizar, salvar e apresentar seus projetos como portfólio.
+
+---
+
+## 🧭 Sumário Rápido
+
+1. [Boas-vindas e como estudar sem travar](#-1-boas-vindas-e-como-estudar-sem-travar)
+2. [Conceitos essenciais de Lógica de Programação](#-2-conceitos-essenciais-de-lógica-de-programação)
+3. [Guia detalhado de Git e GitHub para iniciantes](#-3-guia-detalhado-de-git-e-github-para-iniciantes)
+4. [Estrutura do repositório e como rodar cada linguagem](#-4-estrutura-do-repositório-e-como-rodar-cada-linguagem)
+5. [Manual de Lógica em Python](#-5-manual-de-lógica-em-python)
+6. [Manual de Lógica em Java](#-6-manual-de-lógica-em-java)
+7. [Manual de Lógica em JavaScript](#-7-manual-de-lógica-em-javascript)
+8. [Tabela comparativa: Python vs. Java vs. JavaScript](#-8-tabela-comparativa-python-vs-java-vs-javascript)
+9. [Trilha de exercícios práticos e boas práticas](#-9-trilha-de-exercícios-práticos-e-boas-práticas)
+
+---
+
+## 👋 1. Boas-vindas e como estudar sem travar
+
+- **Vá no seu ritmo:** 20 a 40 minutos diários de prática real valem mais do que horas lendo sem digitar código.
+- **Digite em vez de apenas copiar:** escrever o código ajuda seu cérebro a fixar a estrutura, os sinais de pontuação e a identificar erros comuns.
+- **Encare erros como pistas:** uma mensagem de erro no terminal não significa que você estragou algo — ela mostra exatamente qual linha ou regra precisa de ajuste.
+- **Escolha uma linguagem principal primeiro:** comece praticando os exercícios em uma linguagem (como Python ou JavaScript) e depois compare como a mesma lógica funciona nas outras.
+
+---
+
+## 🧠 2. Conceitos essenciais de Lógica de Programação
+
+| Conceito | O que significa na prática | Analogia do dia a dia |
+| :--- | :--- | :--- |
+| **Algoritmo** | Sequência ordenada e clara de passos para resolver um problema. | Uma receita de bolo: a ordem dos passos importa para o resultado dar certo. |
+| **Entrada, Processamento e Saída** | Receber dados (**entrada**), calcular ou comparar (**processamento**) e mostrar o resultado (**saída**). | Fazer suco: laranjas e água (entrada) → espremer e coar (processamento) → suco no copo (saída). |
+| **Variável** | Espaço na memória com um nome (etiqueta) onde guardamos um valor. | Uma caixa etiquetada (`idade`, `nota`) onde você guarda uma informação. |
+| **Tipos de dados** | Categoria da informação: texto (`string`), inteiro (`int`), decimal (`float`/`double`) e lógico (`boolean`). | Separar potes diferentes para líquidos, grãos e temperos. |
+| **Operadores** | Símbolos para fazer contas (`+`, `-`, `*`, `/`, `%`), comparar (`>`, `<`, `==`) e combinar condições (`E`, `OU`, `NÃO`). | Calculadora e balança de comparação. |
+| **Condicional (`se / senão`)** | Permite que o programa tome decisões diferentes conforme uma condição. | **Se** chover, leve guarda-chuva; **senão**, vá sem ele. |
+| **Laço de repetição (`loop`)** | Repete um bloco de instruções várias vezes sem duplicar código manualmente. | Lavar pratos: enquanto houver prato sujo na pia, lave e enxágue um por um. |
+| **Função / Método** | Bloco reutilizável de código com um nome que executa uma tarefa específica. | Criar um botão "Fazer Café" em vez de repetir todos os passos toda vez. |
+
+---
+
+## 🐙 3. Guia detalhado de Git e GitHub para iniciantes
+
+### Git vs. GitHub: qual é a diferença?
+
+| Ferramenta | O que faz na prática | Onde fica | Analogia simples |
+| :--- | :--- | :--- | :--- |
+| **Git** | Controla versões dos seus arquivos, registra o histórico de mudanças e permite voltar atrás se algo der errado. | No **seu computador** (local). | O sistema de *checkpoints* (pontos salvos) de um jogo no seu console. |
+| **GitHub** | Hospeda seus repositórios na internet, permite colaboração e exibe seu portfólio. | Na **nuvem** (`github.com`). | Uma estante online onde você guarda e mostra seus projetos salvos. |
+
+### Glossário essencial
+
+- **Repositório (`Repo`):** pasta de um projeto monitorada pelo Git (local no computador e/ou remota no GitHub).
+- **`README.md`:** página principal em Markdown exibida na abertura do repositório explicando o projeto.
+- **`.gitignore`:** arquivo que lista o que o Git deve ignorar (caches, dependências pesadas, arquivos `.env` com senhas).
+- **Clone (`git clone`):** baixa pela primeira vez uma cópia completa de um repositório do GitHub para o seu computador.
+- **Commit (`git commit`):** salva um ponto no histórico local do Git com uma mensagem explicando o que mudou.
+- **Push (`git push`):** envia seus commits locais para o repositório no GitHub.
+- **Pull (`git pull`):** baixa do GitHub para o seu computador as atualizações mais recentes.
+- **Branch:** linha paralela de desenvolvimento para testar mudanças sem mexer direto na linha principal (`main`).
+- **Fork & Pull Request (`PR`):** copiar o repositório de outra pessoa para sua conta (`Fork`) e propor melhorias (`Pull Request`).
+
+### Configuração inicial (apenas na primeira vez)
+
+```bash
+git config --global user.name "Seu Nome"
+git config --global user.email "seu-email@exemplo.com"
+
+
+
+# 1. Baixar o repositório para o computador (apenas na primeira vez)
+git clone [https://github.com/SEU-USUARIO/nome-do-repositorio.git](https://github.com/SEU-USUARIO/nome-do-repositorio.git)
+cd nome-do-repositorio
+
+# 2. Trazer novidades do GitHub antes de começar a editar
+git pull origin main
+
+# 3. Conferir o que foi criado ou modificado
+git status
+
+# 4. Preparar os arquivos para o salvamento
+git add .
+
+# 5. Criar um commit com uma mensagem clara e descritiva
+git commit -m "feat: adiciona exercicios de logica em Python, Java e JavaScript"
+
+# 6. Enviar para o GitHub
+git push origin main
+
+
+
+### Erros comuns e como resolver com calma
+
+| Situação / Erro | O que aconteceu | Como resolver |
+| :--- | :--- | :--- |
+| `fatal: not a git repository` | Comando executado fora da pasta do projeto. | Entre na pasta certa com `cd nome-da-pasta`. |
+| `nothing to commit, working tree clean` | Nenhuma alteração nova foi feita desde o último commit. | Edite ou crie um arquivo e salve antes de rodar `git add` e `git commit`. |
+| `Updates were rejected... behind` | Existem alterações no GitHub que ainda não estão no seu computador. | Rode `git pull origin main` antes de dar `git push origin main`. |
+| `Authentication failed` no `git push` | O GitHub não aceita senha comum da conta no terminal via HTTPS. | Configure um **Personal Access Token (PAT)** ou uma **chave SSH**. |
